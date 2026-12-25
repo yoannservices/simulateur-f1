@@ -1,6 +1,6 @@
 # Simulateur de Formule 1
 
-Version : 1.0.0 (2026-12-25)
+Version : 1.0.1 (2026-12-25)
 
 (ancien nom : Apex GP, renommé le 2026-12-02)
 
@@ -23,7 +23,7 @@ Z gaz · S frein · Q / D tourner (flèches aussi) · Espace DRS · E / Maj mont
 
 ## Lancer
 
-Lancer : depuis `public/web/`, `npx --yes http-server . -p 5180 -c-1 -o`, puis http://localhost:5180/loisirs/simulateur-f1/ (configuration `site` de `public/web/.claude/launch.json`).
+Lancer : depuis `public/web/`, `python -m http.server 8000`, puis http://localhost:8000/loisirs/simulateur-f1/ (ou entrée `site` de `public/web/.claude/launch.json`, port 5180).
 
 Le double-clic sur `index.html` (Chrome ou Edge) marche aussi.
 
